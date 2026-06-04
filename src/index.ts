@@ -28,6 +28,7 @@ const VERSION = "0.1.0";
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
+const outputPath = args.includes("--output") ? args[args.indexOf("--output") + 1] : undefined;
 
   // ─── CLI Commands ────────────────────────────────────────────
 
