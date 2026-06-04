@@ -28,6 +28,7 @@ const VERSION = "0.1.0";
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
+const speed = args.includes("--speed") ? parseInt(args[args.indexOf("--speed") + 1], 10) : undefined;
 
   // ─── CLI Commands ────────────────────────────────────────────
 
