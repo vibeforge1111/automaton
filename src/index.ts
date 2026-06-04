@@ -28,6 +28,7 @@ const VERSION = "0.1.0";
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
+const width = args.includes("--width") ? parseInt(args[args.indexOf("--width") + 1], 10) : undefined;
 
   // ─── CLI Commands ────────────────────────────────────────────
 
