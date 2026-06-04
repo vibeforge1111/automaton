@@ -28,6 +28,7 @@ const VERSION = "0.1.0";
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
+const height = args.includes("--height") ? parseInt(args[args.indexOf("--height") + 1], 10) : undefined;
 
   // ─── CLI Commands ────────────────────────────────────────────
 
